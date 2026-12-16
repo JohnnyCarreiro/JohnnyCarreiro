@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img alt="Johnny Carreiro — Senior Software Engineer · Rust, TypeScript, distributed systems, applied AI · Founder of ConsoliDados — applied engineering, no platform lock-in" src="./assets/hero-light.svg" width="820">
+    <img alt="Johnny Carreiro — Senior Software Engineer · Rust, TypeScript, distributed systems, applied AI · applied engineering via ConsoliDados, no platform lock-in" src="./assets/hero-light.svg" width="820">
   </picture>
 </div>
 
