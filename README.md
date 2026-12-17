@@ -19,13 +19,14 @@
 
 ### Selected work
 
+- 💬 **[Talk to your data](https://github.com/JohnnyCarreiro/talk-to-your-data-lite)** — ask business questions in plain language, get a dashboard back: KPI cards, interactive charts with drill-down and a short summary (Generative UI). The AI writes the SQL; the code holds the keys: read-only, row caps, self-correction, every step traced. Rust · DuckDB · React.
 - 🛡️ **[Anatomy of a Contagious Interview](https://consolidados.digital/en/blog/anatomia-contagious-interview)** — I dissected a real malware sample disguised as a job interview (two coordinated payloads, a typosquatted C2). What separates a senior from the target.
-- 🧪 **[Open-source analysis sandbox](https://github.com/JohnnyCarreiro/sandbox)** — a dockerized, reproducible environment to detonate samples safely.
+- 🧪 **[Open-source analysis sandbox](https://github.com/ConsoliDados/sandbox)** — a dockerized, reproducible environment to detonate samples safely.
 - 📊 **[Cases](https://consolidados.digital/en/cases)** — real engagements, anonymized, with numbers (under NDA).
 - 🎤 **Talk** — applied AI, Faculdade Franco Montoro (2026).
 - 🏢 **[@ConsoliDados](https://github.com/ConsoliDados)** — open methodology, playbooks, and internal tooling.
 
-> _Showcase repos on the way — UUID v7 Postgres benchmark, self-hosted LLM agent (MCP), strangler pattern. Reproducible, with numbers._
+> _More showcase repos on the way — UUID v7 Postgres benchmark, strangler pattern. Reproducible, with numbers._
 
 ### Latest writing
 
